@@ -43,5 +43,10 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.69.0",
     "vite": "^8.2.2"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "seroval": "^1.6.12",
+    "seroval-plugins": "^1.6.12"
   }
 }
